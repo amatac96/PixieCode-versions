@@ -1,10 +1,10 @@
 {
-  "url": "https://github.com/amatac96/PixieCode/releases/download/1.143.18212/PixieCode-linux-x64-1.143.18212.tar.gz",
-  "name": "1.143.18212",
-  "version": "04a716d651b0b69187cadca15259cb17f867296f",
-  "productVersion": "1.143.18212.0",
-  "hash": "64bd64c0fd0a8a3ec00d1c68c733baaba626ead4",
-  "timestamp": "1796704518026",
-  "sha256hash": "41d005a156523a3cc9fe70374253c485ccbacc9627ceb5989b342dd206a460fa",
-  "pixieVersion": "0.2.1"
+  "url": "https://github.com/amatac96/PixieCode/releases/download/1.143.18213/PixieCode-linux-x64-1.143.18213.tar.gz",
+  "name": "1.143.18213",
+  "version": "cab5eae84129d1a1d7cfa64a8d8b270e140ffcfc",
+  "productVersion": "1.143.18213.0",
+  "hash": "f3ac6f1ebc91f21355b837441764e5bba9087690",
+  "timestamp": "1796707484725",
+  "sha256hash": "216931e7ff27fa941d482acd156cbee20448d2aa8dabfd17b05ccc6b926634c8",
+  "pixieVersion": "0.2.2"
 }
