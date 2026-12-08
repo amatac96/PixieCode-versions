@@ -1,10 +1,10 @@
 {
-  "url": "https://github.com/amatac96/PixieCode/releases/download/1.143.18211/PixieCode-darwin-arm64-1.143.18211.zip",
-  "name": "1.143.18211",
-  "version": "b5fdd96099062d5906dd2f5145a86dd5bf6451d8",
-  "productVersion": "1.143.18211.0",
-  "hash": "403e036cd0f6bec7f6099cc6b5f19d81d616a65d",
-  "timestamp": "1796700799031",
-  "sha256hash": "0e6c964a42278faa3253e56530565889f92c075e76acf292d09fe18a0d9e1627",
-  "pixieVersion": "0.2.0"
+  "url": "https://github.com/amatac96/PixieCode/releases/download/1.143.18212/PixieCode-darwin-arm64-1.143.18212.zip",
+  "name": "1.143.18212",
+  "version": "04a716d651b0b69187cadca15259cb17f867296f",
+  "productVersion": "1.143.18212.0",
+  "hash": "d85df746fc1475f934ebd97101fc92d7f82cbed9",
+  "timestamp": "1796704201147",
+  "sha256hash": "dcb83986832e0b330b3b1d39c95ef200dd74dbb9bcec0480f199f9b8d2c3d2e4",
+  "pixieVersion": "0.2.1"
 }
